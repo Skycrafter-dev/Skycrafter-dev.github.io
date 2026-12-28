@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://skycrafter-dev.github.io/sitemap.xml
+Sitemap: https://skycrafter-dev.github.io/ForeverTAS/sitemap.xml
+Sitemap: https://skycrafter-dev.github.io/ForeverValidator/sitemap.xml
+Sitemap: https://skycrafter-dev.github.io/ForeverTAS-Voice/sitemap.xml

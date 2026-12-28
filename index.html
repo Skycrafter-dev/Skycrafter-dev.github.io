@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skycrafter: TrackMania tools for TAS, physics and replay validation</title>
+<meta name="description" content="Tools for TrackMania by Skycrafter: ForeverTAS, a free TAS tool for TMNF and TMUF, the ForeverValidator physics engine and replay validator, and TICK, a TAS tool for Trackmania 2020.">
+<link rel="canonical" href="https://skycrafter-dev.github.io/">
+<meta name="google-site-verification" content="hrZ-U2vjCGQKPbZCP7o5zkC91E7-O7A-GIcoqYfcyNk">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#0d1117" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Skycrafter">
+<meta property="og:title" content="Skycrafter: TrackMania tools for TAS, physics and replay validation">
+<meta property="og:description" content="ForeverTAS, ForeverValidator, TICK and more: tools for TrackMania Nations Forever, United Forever and Trackmania 2020.">
+<meta property="og:url" content="https://skycrafter-dev.github.io/">
+<meta property="og:image" content="https://skycrafter-dev.github.io/og.jpg">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {"@type": "WebSite", "url": "https://skycrafter-dev.github.io/", "name": "Skycrafter"},
+    {"@type": "Person", "@id": "https://skycrafter-dev.github.io/#me", "name": "Skycrafter", "url": "https://skycrafter-dev.github.io/",
+     "sameAs": ["https://github.com/Skycrafter-dev", "https://www.trackmania.wiki/wiki/Skycrafter"]},
+    {"@type": "ItemList", "name": "TrackMania tools by Skycrafter", "itemListElement": [
+      {"@type": "ListItem", "position": 1, "url": "https://skycrafter-dev.github.io/ForeverTAS/", "name": "ForeverTAS"},
+      {"@type": "ListItem", "position": 2, "url": "https://skycrafter-dev.github.io/ForeverValidator/", "name": "ForeverValidator"},
+      {"@type": "ListItem", "position": 3, "url": "https://skycrafter-dev.github.io/ForeverTAS-Voice/", "name": "ForeverTAS Voice"},
+      {"@type": "ListItem", "position": 4, "url": "https://github.com/Skycrafter-dev/ForeverProof", "name": "ForeverProof"},
+      {"@type": "ListItem", "position": 5, "url": "https://tmtas.exchange/tools", "name": "TICK"}
+    ]}
+  ]
+}
+</script>
+<style>
+:root{--bg:#fff;--fg:#141a22;--mute:#5b6573;--line:#e3e7ee;--card:#f7f9fc;--accent:#3b6ff5}
+@media (prefers-color-scheme:dark){:root{--bg:#0d1117;--fg:#e6ebf2;--mute:#8b95a3;--line:#252c37;--card:#131922;--accent:#5b8cff}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Ubuntu,sans-serif}
+a{color:var(--accent)}
+main{max-width:960px;margin:auto;padding:0 1.25rem 3rem}
+h1{font-size:clamp(2.2rem,6vw,3.4rem);line-height:1.1;margin:3.5rem 0 .4rem;letter-spacing:-.02em}
+h1 span{display:block;font-size:.42em;font-weight:500;color:var(--mute);letter-spacing:0;margin-top:.6rem}
+h2{font-size:1.35rem;margin:2.8rem 0 .9rem;letter-spacing:-.01em}
+.lead{font-size:1.15rem;max-width:44rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:1rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:1.1rem 1.2rem;display:flex;flex-direction:column}
+.card h3{margin:0 0 .35rem;font-size:1.12rem;display:flex;align-items:center;gap:.6rem}
+.card h3 img{width:28px;height:28px;border-radius:50%}
+.card h3 a{color:var(--fg);text-decoration:none}
+.card h3 a:hover{color:var(--accent)}
+.card p{margin:0 0 .9rem;color:var(--mute);font-size:.95rem}
+.card .links{margin-top:auto;display:flex;gap:1rem;font-size:.92rem;font-weight:600}
+.card .links a{text-decoration:none}
+.tag{white-space:nowrap;font-size:.75rem;font-weight:600;color:var(--mute);border:1px solid var(--line);border-radius:99px;padding:.05rem .55rem;margin-left:auto}
+footer{border-top:1px solid var(--line);color:var(--mute);font-size:.9rem;margin-top:3rem}
+footer div{max-width:960px;margin:auto;padding:1.5rem 1.25rem;display:flex;gap:1.4rem;flex-wrap:wrap}
+footer a{color:var(--mute)}
+</style>
+</head>
+<body>
+<main>
+<h1>Skycrafter<span>TrackMania tools for TAS, physics and replay validation</span></h1>
+<p class="lead">I make tools for TrackMania. Most of them are for TAS (tool-assisted speedruns), and for getting the game's physics exactly right, down to the last bit.</p>
+
+<h2>TrackMania Nations Forever and United Forever</h2>
+<div class="grid">
+  <div class="card">
+    <h3><img src="https://skycrafter-dev.github.io/ForeverTAS/logo.png" alt="" width="28" height="28"><a href="https://skycrafter-dev.github.io/ForeverTAS/">ForeverTAS</a><span class="tag">Windows, Linux</span></h3>
+    <p>Free TAS tool for TMNF and TMUF. Bruteforce searches on the CPU and on NVIDIA and AMD graphics cards, rewind, savestates and a 3D race view.</p>
+    <div class="links"><a href="https://skycrafter-dev.github.io/ForeverTAS/">Website</a><a href="https://github.com/Skycrafter-dev/ForeverTAS/releases/latest">Download</a><a href="https://github.com/Skycrafter-dev/ForeverTAS">GitHub</a></div>
+  </div>
+  <div class="card">
+    <h3><img src="https://skycrafter-dev.github.io/ForeverValidator/favicon.svg" alt="" width="28" height="28"><a href="https://skycrafter-dev.github.io/ForeverValidator/">ForeverValidator</a><span class="tag">C++17</span></h3>
+    <p>TMUF and TMNF physics engine and replay validator. It drives a replay tick by tick, bit for bit like the game, and tells you if the run is valid.</p>
+    <div class="links"><a href="https://skycrafter-dev.github.io/ForeverValidator/">Website</a><a href="https://github.com/Skycrafter-dev/ForeverValidator">GitHub</a></div>
+  </div>
+  <div class="card">
+    <h3><a href="https://skycrafter-dev.github.io/ForeverTAS-Voice/">ForeverTAS Voice</a></h3>
+    <p>Offline voice control for ForeverTAS: say what you want in your own words.</p>
+    <div class="links"><a href="https://skycrafter-dev.github.io/ForeverTAS-Voice/">Website</a><a href="https://github.com/Skycrafter-dev/ForeverTAS-Voice">GitHub</a></div>
+  </div>
+  <div class="card">
+    <h3><a href="https://github.com/Skycrafter-dev/ForeverProof">ForeverProof</a><span class="tag">Lean 4</span></h3>
+    <p>TMUF physics written in Lean 4, matching ForeverValidator bit for bit, with proofs about the uberbug and where the car's speed comes from.</p>
+    <div class="links"><a href="https://github.com/Skycrafter-dev/ForeverProof">GitHub</a></div>
+  </div>
+</div>
+
+<h2>Trackmania 2020</h2>
+<div class="grid">
+  <div class="card">
+    <h3><a href="https://tmtas.exchange/tools">TICK</a><span class="tag">Windows, Linux</span></h3>
+    <p>TAS tool for Trackmania 2020, made with achepta. It runs inside the game: write inputs, play them back, rewind, and let the optimizer search in the background.</p>
+    <div class="links"><a href="https://tmtas.exchange/tools">Download</a><a href="https://www.trackmania.wiki/wiki/TICK">Wiki page</a></div>
+  </div>
+</div>
+
+<h2>Community</h2>
+<div class="grid">
+  <div class="card">
+    <h3><a href="https://tmtas.exchange/">TMTAS Exchange</a></h3>
+    <p>TAS records, replays, events and tools for TMNF, TMUF and Trackmania 2020.</p>
+    <div class="links"><a href="https://tmtas.exchange/">tmtas.exchange</a></div>
+  </div>
+  <div class="card">
+    <h3><a href="https://www.trackmania.wiki/">trackmania.wiki</a></h3>
+    <p>Community wiki about every TrackMania game: players, records, competitions, game mechanics and tools.</p>
+    <div class="links"><a href="https://www.trackmania.wiki/">trackmania.wiki</a></div>
+  </div>
+</div>
+</main>
+<footer><div><a href="https://github.com/Skycrafter-dev">GitHub</a><a href="https://discord.gg/P6bhcpW6YB">ForeverTAS Discord</a><a href="https://www.trackmania.wiki/wiki/Skycrafter">Skycrafter on trackmania.wiki</a></div></footer>
+</body>
+</html>
